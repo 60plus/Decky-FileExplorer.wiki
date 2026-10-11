@@ -1,0 +1,1 @@
+FileExplorer · by **60plus** · [Manual home](https://github.com/60plus/Decky-FileExplorer/wiki/Home) · [Latest release](https://github.com/60plus/Decky-FileExplorer/releases/latest) · [Report a problem](https://github.com/60plus/Decky-FileExplorer/issues)
