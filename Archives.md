@@ -18,7 +18,7 @@ archive. Rename, delete, editing and copying into an archive are unavailable.
 
 | SteamOS PC | SteamOS handheld |
 | --- | --- |
-| [![Archive browsing on PC](https://github.com/60plus/Decky-FileExplorer/blob/main/images/screenshots/02-archive-browsing-63332a829c46.png)](../../images/screenshots/02-archive-browsing-63332a829c46.png) | [![Archive browsing on handheld](https://github.com/60plus/Decky-FileExplorer/blob/main/images/screenshots/handheld-02-archive-1601defed318.png)](../../images/screenshots/handheld-02-archive-1601defed318.png) |
+| [![Archive browsing on PC](https://raw.githubusercontent.com/60plus/Decky-FileExplorer/main/images/screenshots/02-archive-browsing-63332a829c46.png)](https://github.com/60plus/Decky-FileExplorer/blob/main/images/screenshots/02-archive-browsing-63332a829c46.png) | [![Archive browsing on handheld](https://raw.githubusercontent.com/60plus/Decky-FileExplorer/main/images/screenshots/handheld-02-archive-1601defed318.png)](https://github.com/60plus/Decky-FileExplorer/blob/main/images/screenshots/handheld-02-archive-1601defed318.png) |
 
 ## Extract selected files or folders
 
@@ -70,7 +70,7 @@ the file manager.
 
 | SteamOS PC | SteamOS handheld |
 | --- | --- |
-| [![Extraction limit dialog on PC](https://github.com/60plus/Decky-FileExplorer/blob/main/images/screenshots/20-extraction-limit-7b3307f2e97f.png)](../../images/screenshots/20-extraction-limit-7b3307f2e97f.png) | [![Extraction limit dialog on handheld](https://github.com/60plus/Decky-FileExplorer/blob/main/images/screenshots/handheld-20-extraction-limit-28eeebf9955c.png)](../../images/screenshots/handheld-20-extraction-limit-28eeebf9955c.png) |
+| [![Extraction limit dialog on PC](https://raw.githubusercontent.com/60plus/Decky-FileExplorer/main/images/screenshots/20-extraction-limit-7b3307f2e97f.png)](https://github.com/60plus/Decky-FileExplorer/blob/main/images/screenshots/20-extraction-limit-7b3307f2e97f.png) | [![Extraction limit dialog on handheld](https://raw.githubusercontent.com/60plus/Decky-FileExplorer/main/images/screenshots/handheld-20-extraction-limit-28eeebf9955c.png)](https://github.com/60plus/Decky-FileExplorer/blob/main/images/screenshots/handheld-20-extraction-limit-28eeebf9955c.png) |
 
 The bottom result message disappears after six seconds and does not return when
 FileExplorer is reopened. Check the destination before retrying a failed

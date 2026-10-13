@@ -42,7 +42,7 @@ the notifications report **25%, 50%, 75% and completion**.
 
 | SteamOS PC | SteamOS handheld |
 | --- | --- |
-| [![Two file panels on PC](https://github.com/60plus/Decky-FileExplorer/blob/main/images/screenshots/01-two-panels-c446ee4897f4.png)](../../images/screenshots/01-two-panels-c446ee4897f4.png) | [![Two file panels on handheld](https://github.com/60plus/Decky-FileExplorer/blob/main/images/screenshots/handheld-01-two-panels-c2e9c0a15101.png)](../../images/screenshots/handheld-01-two-panels-c2e9c0a15101.png) |
+| [![Two file panels on PC](https://raw.githubusercontent.com/60plus/Decky-FileExplorer/main/images/screenshots/01-two-panels-c446ee4897f4.png)](https://github.com/60plus/Decky-FileExplorer/blob/main/images/screenshots/01-two-panels-c446ee4897f4.png) | [![Two file panels on handheld](https://raw.githubusercontent.com/60plus/Decky-FileExplorer/main/images/screenshots/handheld-01-two-panels-c2e9c0a15101.png)](https://github.com/60plus/Decky-FileExplorer/blob/main/images/screenshots/handheld-01-two-panels-c2e9c0a15101.png) |
 
 ## What this version includes
 

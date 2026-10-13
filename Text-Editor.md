@@ -18,7 +18,7 @@ Extensionless names such as README, LICENSE, Makefile and Dockerfile, plus commo
 
 | SteamOS PC | SteamOS handheld |
 | --- | --- |
-| [![Text editor on PC](https://github.com/60plus/Decky-FileExplorer/blob/main/images/screenshots/pc-text-editor-69a07dff4a63.png)](../../images/screenshots/pc-text-editor-69a07dff4a63.png) | [![Text editor on handheld](https://github.com/60plus/Decky-FileExplorer/blob/main/images/screenshots/handheld-text-editor-04b6c7229072.png)](../../images/screenshots/handheld-text-editor-04b6c7229072.png) |
+| [![Text editor on PC](https://raw.githubusercontent.com/60plus/Decky-FileExplorer/main/images/screenshots/pc-text-editor-69a07dff4a63.png)](https://github.com/60plus/Decky-FileExplorer/blob/main/images/screenshots/pc-text-editor-69a07dff4a63.png) | [![Text editor on handheld](https://raw.githubusercontent.com/60plus/Decky-FileExplorer/main/images/screenshots/handheld-text-editor-04b6c7229072.png)](https://github.com/60plus/Decky-FileExplorer/blob/main/images/screenshots/handheld-text-editor-04b6c7229072.png) |
 
 The **whole editor panel shrinks above Steam's keyboard**, keeping the toolbar,
 active line, nearby text and status visible. The text scrolls as the cursor moves.
@@ -32,7 +32,7 @@ and [scaling examples](https://github.com/60plus/Decky-FileExplorer/wiki/Handhel
 
 | SteamOS PC | SteamOS handheld |
 | --- | --- |
-| [![Editor above Steam keyboard on PC](https://github.com/60plus/Decky-FileExplorer/blob/main/images/screenshots/pc-keyboard-5a4fc1f455bf.png)](../../images/screenshots/pc-keyboard-5a4fc1f455bf.png) | [![Editor above Steam keyboard on handheld](https://github.com/60plus/Decky-FileExplorer/blob/main/images/screenshots/handheld-keyboard-e9da23428780.png)](../../images/screenshots/handheld-keyboard-e9da23428780.png) |
+| [![Editor above Steam keyboard on PC](https://raw.githubusercontent.com/60plus/Decky-FileExplorer/main/images/screenshots/pc-keyboard-5a4fc1f455bf.png)](https://github.com/60plus/Decky-FileExplorer/blob/main/images/screenshots/pc-keyboard-5a4fc1f455bf.png) | [![Editor above Steam keyboard on handheld](https://raw.githubusercontent.com/60plus/Decky-FileExplorer/main/images/screenshots/handheld-keyboard-e9da23428780.png)](https://github.com/60plus/Decky-FileExplorer/blob/main/images/screenshots/handheld-keyboard-e9da23428780.png) |
 
 ## Select, copy and paste
 
@@ -43,7 +43,7 @@ Release the trigger to keep the selection, then press **View / Select** or choos
 
 | SteamOS PC | SteamOS handheld |
 | --- | --- |
-| [![Controller text selection on PC](https://github.com/60plus/Decky-FileExplorer/blob/main/images/screenshots/pc-text-selection-b0988bb31efc.png)](../../images/screenshots/pc-text-selection-b0988bb31efc.png) | [![Controller text selection on handheld](https://github.com/60plus/Decky-FileExplorer/blob/main/images/screenshots/handheld-text-selection-26ef16443cd7.png)](../../images/screenshots/handheld-text-selection-26ef16443cd7.png) |
+| [![Controller text selection on PC](https://raw.githubusercontent.com/60plus/Decky-FileExplorer/main/images/screenshots/pc-text-selection-b0988bb31efc.png)](https://github.com/60plus/Decky-FileExplorer/blob/main/images/screenshots/pc-text-selection-b0988bb31efc.png) | [![Controller text selection on handheld](https://raw.githubusercontent.com/60plus/Decky-FileExplorer/main/images/screenshots/handheld-text-selection-26ef16443cd7.png)](https://github.com/60plus/Decky-FileExplorer/blob/main/images/screenshots/handheld-text-selection-26ef16443cd7.png) |
 
 Move to the destination, press **A** and use **Paste** on Steam's keyboard.
 Pasting replaces selected text or inserts at the cursor. FileExplorer uses the

@@ -117,28 +117,28 @@ captured during a real 4 GiB extraction on this handheld.
 
 ## Media, recovery and controller hints
 
-[![Media file icons](https://github.com/60plus/Decky-FileExplorer/blob/main/images/screenshots/handheld-media-file-icons-11b1b3431f94.png)](../../images/screenshots/handheld-media-file-icons-11b1b3431f94.png)
+[![Media file icons](https://raw.githubusercontent.com/60plus/Decky-FileExplorer/main/images/screenshots/handheld-media-file-icons-11b1b3431f94.png)](https://github.com/60plus/Decky-FileExplorer/blob/main/images/screenshots/handheld-media-file-icons-11b1b3431f94.png)
 
-[![Media audio cover](https://github.com/60plus/Decky-FileExplorer/blob/main/images/screenshots/handheld-media-audio-cover-467c85dcd598.png)](../../images/screenshots/handheld-media-audio-cover-467c85dcd598.png)
+[![Media audio cover](https://raw.githubusercontent.com/60plus/Decky-FileExplorer/main/images/screenshots/handheld-media-audio-cover-467c85dcd598.png)](https://github.com/60plus/Decky-FileExplorer/blob/main/images/screenshots/handheld-media-audio-cover-467c85dcd598.png)
 
-[![Media audio speaker](https://github.com/60plus/Decky-FileExplorer/blob/main/images/screenshots/handheld-media-audio-speaker-568eb786864e.png)](../../images/screenshots/handheld-media-audio-speaker-568eb786864e.png)
+[![Media audio speaker](https://raw.githubusercontent.com/60plus/Decky-FileExplorer/main/images/screenshots/handheld-media-audio-speaker-568eb786864e.png)](https://github.com/60plus/Decky-FileExplorer/blob/main/images/screenshots/handheld-media-audio-speaker-568eb786864e.png)
 
-[![Media video](https://github.com/60plus/Decky-FileExplorer/blob/main/images/screenshots/handheld-media-video-31619e6726cf.png)](../../images/screenshots/handheld-media-video-31619e6726cf.png)
+[![Media video](https://raw.githubusercontent.com/60plus/Decky-FileExplorer/main/images/screenshots/handheld-media-video-31619e6726cf.png)](https://github.com/60plus/Decky-FileExplorer/blob/main/images/screenshots/handheld-media-video-31619e6726cf.png)
 
-[![Media fullscreen](https://github.com/60plus/Decky-FileExplorer/blob/main/images/screenshots/handheld-media-fullscreen-94247f0d6d63.png)](../../images/screenshots/handheld-media-fullscreen-94247f0d6d63.png)
+[![Media fullscreen](https://raw.githubusercontent.com/60plus/Decky-FileExplorer/main/images/screenshots/handheld-media-fullscreen-94247f0d6d63.png)](https://github.com/60plus/Decky-FileExplorer/blob/main/images/screenshots/handheld-media-fullscreen-94247f0d6d63.png)
 
-[![Text editor](https://github.com/60plus/Decky-FileExplorer/blob/main/images/screenshots/handheld-text-editor-04b6c7229072.png)](../../images/screenshots/handheld-text-editor-04b6c7229072.png)
+[![Text editor](https://raw.githubusercontent.com/60plus/Decky-FileExplorer/main/images/screenshots/handheld-text-editor-04b6c7229072.png)](https://github.com/60plus/Decky-FileExplorer/blob/main/images/screenshots/handheld-text-editor-04b6c7229072.png)
 
-[![Keyboard](https://github.com/60plus/Decky-FileExplorer/blob/main/images/screenshots/handheld-keyboard-e9da23428780.png)](../../images/screenshots/handheld-keyboard-e9da23428780.png)
+[![Keyboard](https://raw.githubusercontent.com/60plus/Decky-FileExplorer/main/images/screenshots/handheld-keyboard-e9da23428780.png)](https://github.com/60plus/Decky-FileExplorer/blob/main/images/screenshots/handheld-keyboard-e9da23428780.png)
 
-[![Background copy recovery](https://github.com/60plus/Decky-FileExplorer/blob/main/images/screenshots/handheld-background-copy-recovery-6deea8398b9c.png)](../../images/screenshots/handheld-background-copy-recovery-6deea8398b9c.png)
+[![Background copy recovery](https://raw.githubusercontent.com/60plus/Decky-FileExplorer/main/images/screenshots/handheld-background-copy-recovery-6deea8398b9c.png)](https://github.com/60plus/Decky-FileExplorer/blob/main/images/screenshots/handheld-background-copy-recovery-6deea8398b9c.png)
 
-[![Legend settings](https://github.com/60plus/Decky-FileExplorer/blob/main/images/screenshots/handheld-legend-settings-d72959d22017.png)](../../images/screenshots/handheld-legend-settings-d72959d22017.png)
+[![Legend settings](https://raw.githubusercontent.com/60plus/Decky-FileExplorer/main/images/screenshots/handheld-legend-settings-d72959d22017.png)](https://github.com/60plus/Decky-FileExplorer/blob/main/images/screenshots/handheld-legend-settings-d72959d22017.png)
 
-[![Hidden legends](https://github.com/60plus/Decky-FileExplorer/blob/main/images/screenshots/handheld-hidden-legends-71446564d09c.png)](../../images/screenshots/handheld-hidden-legends-71446564d09c.png)
+[![Hidden legends](https://raw.githubusercontent.com/60plus/Decky-FileExplorer/main/images/screenshots/handheld-hidden-legends-71446564d09c.png)](https://github.com/60plus/Decky-FileExplorer/blob/main/images/screenshots/handheld-hidden-legends-71446564d09c.png)
 
 ## Compare controller legends
 
 Panel only, Steam bar only, both and hidden. Four native captures arranged side by side.
 
-[![Four controller legend modes on handheld](https://github.com/60plus/Decky-FileExplorer/blob/main/images/screenshots/handheld-legend-comparison-9301ecfb7c8a.png)](../../images/screenshots/handheld-legend-comparison-9301ecfb7c8a.png)
+[![Four controller legend modes on handheld](https://raw.githubusercontent.com/60plus/Decky-FileExplorer/main/images/screenshots/handheld-legend-comparison-9301ecfb7c8a.png)](https://github.com/60plus/Decky-FileExplorer/blob/main/images/screenshots/handheld-legend-comparison-9301ecfb7c8a.png)

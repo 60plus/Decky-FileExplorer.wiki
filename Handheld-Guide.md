@@ -50,7 +50,7 @@ up/down closes the explanation. **B** returns to FileExplorer's own menu.
 keeps controller actions available; closing FileExplorer restores Steam's normal
 controls. The panel and Steam bar use the same active hints and order.
 
-[![Four controller legend modes on a handheld](https://github.com/60plus/Decky-FileExplorer/blob/main/images/screenshots/handheld-legend-comparison-9301ecfb7c8a.png)](../../images/screenshots/handheld-legend-comparison-9301ecfb7c8a.png)
+[![Four controller legend modes on a handheld](https://raw.githubusercontent.com/60plus/Decky-FileExplorer/main/images/screenshots/handheld-legend-comparison-9301ecfb7c8a.png)](https://github.com/60plus/Decky-FileExplorer/blob/main/images/screenshots/handheld-legend-comparison-9301ecfb7c8a.png)
 
 ## Edit text above Steam's keyboard
 

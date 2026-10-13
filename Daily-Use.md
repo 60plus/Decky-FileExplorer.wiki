@@ -17,7 +17,7 @@ and where to show the controller hints.
 
 | SteamOS PC | SteamOS handheld |
 | --- | --- |
-| [![Source and destination panels on PC](https://github.com/60plus/Decky-FileExplorer/blob/main/images/screenshots/01-two-panels-c446ee4897f4.png)](../../images/screenshots/01-two-panels-c446ee4897f4.png) | [![Source and destination panels on handheld](https://github.com/60plus/Decky-FileExplorer/blob/main/images/screenshots/handheld-01-two-panels-c2e9c0a15101.png)](../../images/screenshots/handheld-01-two-panels-c2e9c0a15101.png) |
+| [![Source and destination panels on PC](https://raw.githubusercontent.com/60plus/Decky-FileExplorer/main/images/screenshots/01-two-panels-c446ee4897f4.png)](https://github.com/60plus/Decky-FileExplorer/blob/main/images/screenshots/01-two-panels-c446ee4897f4.png) | [![Source and destination panels on handheld](https://raw.githubusercontent.com/60plus/Decky-FileExplorer/main/images/screenshots/handheld-01-two-panels-c2e9c0a15101.png)](https://github.com/60plus/Decky-FileExplorer/blob/main/images/screenshots/handheld-01-two-panels-c2e9c0a15101.png) |
 
 Open a folder with **A**. The **..** row and **B** go to its parent. At the
 filesystem or share root, **B** closes FileExplorer. The toolbar's **Close** button
@@ -73,7 +73,7 @@ selection square to toggle it. Use **Refresh** after changes made by another app
 
 | SteamOS PC | SteamOS handheld |
 | --- | --- |
-| [![File options on PC](https://github.com/60plus/Decky-FileExplorer/blob/main/images/screenshots/08-file-options-218d6cc6a81f.png)](../../images/screenshots/08-file-options-218d6cc6a81f.png) | [![File options on handheld](https://github.com/60plus/Decky-FileExplorer/blob/main/images/screenshots/handheld-08-options-9a6d345c8081.png)](../../images/screenshots/handheld-08-options-9a6d345c8081.png) |
+| [![File options on PC](https://raw.githubusercontent.com/60plus/Decky-FileExplorer/main/images/screenshots/08-file-options-218d6cc6a81f.png)](https://github.com/60plus/Decky-FileExplorer/blob/main/images/screenshots/08-file-options-218d6cc6a81f.png) | [![File options on handheld](https://raw.githubusercontent.com/60plus/Decky-FileExplorer/main/images/screenshots/handheld-08-options-9a6d345c8081.png)](https://github.com/60plus/Decky-FileExplorer/blob/main/images/screenshots/handheld-08-options-9a6d345c8081.png) |
 
 | Option | What it does |
 | --- | --- |
