@@ -4,7 +4,7 @@
 
 Manage files on your **SteamOS PC or handheld** without leaving Gaming Mode.
 FileExplorer opens two folders side by side, with controller controls for copying,
-archive browsing, text editing, image previews and network shares.
+archive browsing, text editing, image previews, audio/video playback and network shares.
 
 This manual describes **FileExplorer**. The screenshots were captured from the
 installed plugin on a SteamOS PC and ROG Ally handheld, using demonstration files and real LAN discovery
@@ -16,11 +16,14 @@ results. Steam supplies the button glyphs for the active controller.
 | --- | --- |
 | Install the plugin or update the installed ZIP | [Installation](https://github.com/60plus/Decky-FileExplorer/wiki/Installation) |
 | Learn the controls and use the two panels | [Everyday use](https://github.com/60plus/Decky-FileExplorer/wiki/Daily-Use) |
+| Set up the layout, keyboard and controller hints on a handheld | [Handheld guide](https://github.com/60plus/Decky-FileExplorer/wiki/Handheld-Guide) |
 | Copy files and leave a transfer running | [Copying and background jobs](https://github.com/60plus/Decky-FileExplorer/wiki/Copy-and-Background-Jobs) |
 | Open an archive and extract only what I need | [Archives](https://github.com/60plus/Decky-FileExplorer/wiki/Archives) |
 | Edit TXT, CFG, JSON or other small text files | [Text editor](https://github.com/60plus/Decky-FileExplorer/wiki/Text-Editor) |
 | View pictures and switch between them with the controller | [Image viewer](https://github.com/60plus/Decky-FileExplorer/wiki/Image-Viewer) |
-| See the handheld layout and make room for more text | [Handheld screenshots and scaling](https://github.com/60plus/Decky-FileExplorer/wiki/Handheld-Gallery) |
+| Play audio and video with the controller | [Media player](https://github.com/60plus/Decky-FileExplorer/wiki/Media-Player) |
+| Check audio, video and text file support | [Supported formats](https://github.com/60plus/Decky-FileExplorer/wiki/Supported-Formats) |
+| Browse all handheld feature screenshots | [Handheld gallery](https://github.com/60plus/Decky-FileExplorer/wiki/Handheld-Gallery) |
 | Find a NAS, connect to SMB or open a mounted share | [Network shares](https://github.com/60plus/Decky-FileExplorer/wiki/Network-Shares) |
 | Show hidden files, change sorting or empty Trash | [Settings and Trash](https://github.com/60plus/Decky-FileExplorer/wiki/Settings-and-Trash) |
 | Understand the implementation | [How it works](https://github.com/60plus/Decky-FileExplorer/wiki/How-It-Works) |
@@ -37,7 +40,9 @@ results. Steam supplies the button glyphs for the active controller.
 The copy continues if you close FileExplorer. Reopen it to see progress, or let
 the notifications report **25%, 50%, 75% and completion**.
 
-![Two panels with multiple folders selected](https://raw.githubusercontent.com/60plus/Decky-FileExplorer/main/images/screenshots/01-two-panels-c446ee4897f4.png)
+| SteamOS PC | SteamOS handheld |
+| --- | --- |
+| [![Two file panels on PC](https://github.com/60plus/Decky-FileExplorer/blob/main/images/screenshots/01-two-panels-c446ee4897f4.png)](../../images/screenshots/01-two-panels-c446ee4897f4.png) | [![Two file panels on handheld](https://github.com/60plus/Decky-FileExplorer/blob/main/images/screenshots/handheld-01-two-panels-c2e9c0a15101.png)](../../images/screenshots/handheld-01-two-panels-c2e9c0a15101.png) |
 
 ## What this version includes
 
@@ -51,6 +56,8 @@ The **Update** page checks the
 verifies the download and opens Decky's installation prompt. Startup checks notify
 once per OS boot when an update is available and can be disabled in Settings.
 
-The recorded test environment is **SteamOS 3.8.28 with Decky Loader 3.2.10 on an
-x86-64 PC**. See the [verification notes](https://github.com/60plus/Decky-FileExplorer/blob/main/docs/TESTING.md) for the checks and their
-limits, and the [full screenshot gallery](https://github.com/60plus/Decky-FileExplorer/blob/main/docs/SCREENSHOTS.md) for the feature captures.
+The recorded test environments are a **SteamOS PC and a ROG Ally handheld**, both
+running **SteamOS 3.8.28 with Decky Loader 3.2.10**. See the
+[verification notes](https://github.com/60plus/Decky-FileExplorer/blob/main/docs/TESTING.md) for the checks and their limits. Browse the
+[PC gallery](https://github.com/60plus/Decky-FileExplorer/blob/main/docs/SCREENSHOTS.md) or [handheld gallery](https://github.com/60plus/Decky-FileExplorer/wiki/Handheld-Gallery), or start
+with the [handheld setup and controls guide](https://github.com/60plus/Decky-FileExplorer/wiki/Handheld-Guide).
