@@ -17,6 +17,7 @@
 - [Settings and Trash](https://github.com/60plus/Decky-FileExplorer/wiki/Settings-and-Trash)
 - [How it works](https://github.com/60plus/Decky-FileExplorer/wiki/How-It-Works)
 - [Troubleshooting](https://github.com/60plus/Decky-FileExplorer/wiki/Troubleshooting)
+- [Support FileExplorer](https://github.com/60plus/Decky-FileExplorer/wiki/Support)
 
 ## Project
 

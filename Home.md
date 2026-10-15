@@ -30,6 +30,7 @@ results. Steam supplies the button glyphs for the active controller.
 | Show hidden files, change sorting or empty Trash | [Settings and Trash](https://github.com/60plus/Decky-FileExplorer/wiki/Settings-and-Trash) |
 | Understand the implementation | [How it works](https://github.com/60plus/Decky-FileExplorer/wiki/How-It-Works) |
 | Resolve an error or collect useful diagnostics | [Troubleshooting](https://github.com/60plus/Decky-FileExplorer/wiki/Troubleshooting) |
+| Support FileExplorer development | [Support](https://github.com/60plus/Decky-FileExplorer/wiki/Support) |
 
 ## Your first copy
 
