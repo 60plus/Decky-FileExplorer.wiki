@@ -1,5 +1,7 @@
 # FileExplorer user guide
 
+The screenshots and manual show the current development interface. The [latest public release](https://github.com/60plus/Decky-FileExplorer/releases/latest) may not include every feature shown yet.
+
 ![FileExplorer: Two panels. One controller.](https://raw.githubusercontent.com/60plus/Decky-FileExplorer/main/images/cover.png)
 
 Manage files on your **SteamOS PC or handheld** without leaving Gaming Mode.
@@ -15,10 +17,12 @@ results. Steam supplies the button glyphs for the active controller.
 | I want to… | Guide |
 | --- | --- |
 | Install the plugin or update the installed ZIP | [Installation](https://github.com/60plus/Decky-FileExplorer/wiki/Installation) |
+| Choose a Handheld or Steam PC profile and customize it | [First setup](https://github.com/60plus/Decky-FileExplorer/wiki/First-Setup) |
 | Learn the controls and use the two panels | [Everyday use](https://github.com/60plus/Decky-FileExplorer/wiki/Daily-Use) |
 | Set up the layout, keyboard and controller hints on a handheld | [Handheld guide](https://github.com/60plus/Decky-FileExplorer/wiki/Handheld-Guide) |
-| Copy files and leave a transfer running | [Copying and background jobs](https://github.com/60plus/Decky-FileExplorer/wiki/Copy-and-Background-Jobs) |
-| Open an archive and extract only what I need | [Archives](https://github.com/60plus/Decky-FileExplorer/wiki/Archives) |
+| Copy or move files and leave a transfer running | [Copying and background jobs](https://github.com/60plus/Decky-FileExplorer/wiki/Copy-and-Background-Jobs) |
+| Create an archive, browse it or extract selected files | [Archives](https://github.com/60plus/Decky-FileExplorer/wiki/Archives) |
+| Add a non-Steam application or open a game's folder | [Steam integration](https://github.com/60plus/Decky-FileExplorer/wiki/Steam-Integration) |
 | Edit TXT, CFG, JSON or other small text files | [Text editor](https://github.com/60plus/Decky-FileExplorer/wiki/Text-Editor) |
 | View pictures and switch between them with the controller | [Image viewer](https://github.com/60plus/Decky-FileExplorer/wiki/Image-Viewer) |
 | Play audio and video with the controller | [Media player](https://github.com/60plus/Decky-FileExplorer/wiki/Media-Player) |
@@ -42,7 +46,7 @@ the notifications report **25%, 50%, 75% and completion**.
 
 | SteamOS PC | SteamOS handheld |
 | --- | --- |
-| [![Two file panels on PC](https://raw.githubusercontent.com/60plus/Decky-FileExplorer/main/images/screenshots/01-two-panels-c446ee4897f4.png)](https://github.com/60plus/Decky-FileExplorer/blob/main/images/screenshots/01-two-panels-c446ee4897f4.png) | [![Two file panels on handheld](https://raw.githubusercontent.com/60plus/Decky-FileExplorer/main/images/screenshots/handheld-01-two-panels-c2e9c0a15101.png)](https://github.com/60plus/Decky-FileExplorer/blob/main/images/screenshots/handheld-01-two-panels-c2e9c0a15101.png) |
+| [![Two file panels on PC](https://raw.githubusercontent.com/60plus/Decky-FileExplorer/main/images/screenshots/pc-two-panels-c507ff7187f6.png)](https://github.com/60plus/Decky-FileExplorer/blob/main/images/screenshots/pc-two-panels-c507ff7187f6.png) | [![Two file panels on handheld](https://raw.githubusercontent.com/60plus/Decky-FileExplorer/main/images/screenshots/handheld-two-panels-f825575c3911.png)](https://github.com/60plus/Decky-FileExplorer/blob/main/images/screenshots/handheld-two-panels-f825575c3911.png) |
 
 ## What this version includes
 

@@ -2,10 +2,12 @@
 
 - [Manual home](https://github.com/60plus/Decky-FileExplorer/wiki/Home)
 - [Installation and updates](https://github.com/60plus/Decky-FileExplorer/wiki/Installation)
+- [First setup and profiles](https://github.com/60plus/Decky-FileExplorer/wiki/First-Setup)
 - [Everyday use](https://github.com/60plus/Decky-FileExplorer/wiki/Daily-Use)
 - [Handheld guide](https://github.com/60plus/Decky-FileExplorer/wiki/Handheld-Guide)
 - [Copying and background jobs](https://github.com/60plus/Decky-FileExplorer/wiki/Copy-and-Background-Jobs)
 - [Archives](https://github.com/60plus/Decky-FileExplorer/wiki/Archives)
+- [Steam integration](https://github.com/60plus/Decky-FileExplorer/wiki/Steam-Integration)
 - [Text editor](https://github.com/60plus/Decky-FileExplorer/wiki/Text-Editor)
 - [Image viewer](https://github.com/60plus/Decky-FileExplorer/wiki/Image-Viewer)
 - [Media player](https://github.com/60plus/Decky-FileExplorer/wiki/Media-Player)

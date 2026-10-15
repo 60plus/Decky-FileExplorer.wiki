@@ -17,7 +17,7 @@ Steam's header and controller controls.
 
 | SteamOS PC | SteamOS handheld |
 | --- | --- |
-| [![Image preview on PC](https://raw.githubusercontent.com/60plus/Decky-FileExplorer/main/images/screenshots/13-image-viewer-b9b28a6b4bd2.png)](https://github.com/60plus/Decky-FileExplorer/blob/main/images/screenshots/13-image-viewer-b9b28a6b4bd2.png) | [![Image preview on handheld](https://raw.githubusercontent.com/60plus/Decky-FileExplorer/main/images/screenshots/handheld-06-image-34c223c97b74.png)](https://github.com/60plus/Decky-FileExplorer/blob/main/images/screenshots/handheld-06-image-34c223c97b74.png) |
+| [![Image preview on PC](https://raw.githubusercontent.com/60plus/Decky-FileExplorer/main/images/screenshots/pc-image-viewer-a75b84e35404.png)](https://github.com/60plus/Decky-FileExplorer/blob/main/images/screenshots/pc-image-viewer-a75b84e35404.png) | [![Image preview on handheld](https://raw.githubusercontent.com/60plus/Decky-FileExplorer/main/images/screenshots/handheld-image-viewer-2f8dad58f33f.png)](https://github.com/60plus/Decky-FileExplorer/blob/main/images/screenshots/handheld-image-viewer-2f8dad58f33f.png) |
 
 The header shows the filename, its position in the folder's image list, dimensions
 and file size. The viewer uses the panel's current sort order and hidden-file
@@ -33,7 +33,7 @@ that archive folder.
 
 | SteamOS PC | SteamOS handheld |
 | --- | --- |
-| [![Image inside an archive on PC](https://raw.githubusercontent.com/60plus/Decky-FileExplorer/main/images/screenshots/14-archive-image-ef37a7c65758.png)](https://github.com/60plus/Decky-FileExplorer/blob/main/images/screenshots/14-archive-image-ef37a7c65758.png) | [![Image inside an archive on handheld](https://raw.githubusercontent.com/60plus/Decky-FileExplorer/main/images/screenshots/handheld-07-archive-image-99f769bea171.png)](https://github.com/60plus/Decky-FileExplorer/blob/main/images/screenshots/handheld-07-archive-image-99f769bea171.png) |
+| [![Image inside an archive on PC](https://raw.githubusercontent.com/60plus/Decky-FileExplorer/main/images/screenshots/pc-archive-image-6f938b6f1c25.png)](https://github.com/60plus/Decky-FileExplorer/blob/main/images/screenshots/pc-archive-image-6f938b6f1c25.png) | [![Image inside an archive on handheld](https://raw.githubusercontent.com/60plus/Decky-FileExplorer/main/images/screenshots/handheld-archive-image-7ec3c216b3f7.png)](https://github.com/60plus/Decky-FileExplorer/blob/main/images/screenshots/handheld-archive-image-7ec3c216b3f7.png) |
 
 Previewing leaves the source unchanged. An archive preview temporarily extracts
 only the selected image and cleans up that temporary file. An archive stored on
