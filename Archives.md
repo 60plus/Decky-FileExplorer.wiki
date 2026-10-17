@@ -50,6 +50,11 @@ uncompressed payload is shown as a single file named `data`.
 The panel marks the location **Archive • read-only**. Browsing does not modify the
 archive. Rename, delete, editing and copying into an archive are unavailable.
 
+You can browse archives while a transfer is running. A remote archive may need
+to download before its contents appear; **Reading archive** shows that the
+request is in progress. Completing another transfer does not cancel that request.
+Packing and extraction can also run alongside unrelated transfers or join the queue.
+
 | SteamOS PC | SteamOS handheld |
 | --- | --- |
 | [![Archive browsing on PC](https://raw.githubusercontent.com/60plus/Decky-FileExplorer/main/images/screenshots/pc-archive-browsing-a8dd18da7330.png)](https://github.com/60plus/Decky-FileExplorer/blob/main/images/screenshots/pc-archive-browsing-a8dd18da7330.png) | [![Archive browsing on handheld](https://raw.githubusercontent.com/60plus/Decky-FileExplorer/main/images/screenshots/handheld-archive-browsing-fa56fd9ee809.png)](https://github.com/60plus/Decky-FileExplorer/blob/main/images/screenshots/handheld-archive-browsing-fa56fd9ee809.png) |
